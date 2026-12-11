@@ -14,7 +14,7 @@
     "get": "node ./lib/get-models.js",
     "typecheck": "tsc -p jsconfig.json"
   },
-  "author": "mankey-ru",
+  "author": "https://github.com/mankey-ru",
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"

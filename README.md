@@ -207,4 +207,9 @@ whisper-generator/
 
 ## License
 
-MIT — `author`: [mankey-ru](https://github.com/mankey-ru).
+MIT.
+
+## Author
+
+- GitHub: https://github.com/mankey-ru
+- LinkedIn: https://www.linkedin.com/in/pavel-pro
